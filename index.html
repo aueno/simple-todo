@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Todo</title>
+    <!-- Bootstrap(UIライブラリ）を使いたい場合は，以下のコメントを削除 -->
+    <!-- <link rel="stylesheet" href="./lib/bootstrap/css/bootstrap.min.css" /> -->
+  </head>
+  <body>
+    <h1>Todo</h1>
+    <form id="todo-form">
+      <input id="todo-input" placeholder="Add a todo" />
+      <button type="submit">追加</button>
+    </form>
+
+    <ul id="todo-list"></ul>
+
+    <div>
+      <button id="clear-completed">選択済みのタスクを削除</button>
+    </div>
+
+    <script src="main.js"></script>
+    <!-- Bootstrap(UIライブラリ）を使いたい場合は，以下のコメントを削除 -->
+    <!-- <script src="./lib/bootstrap/js/bootstrap.bundle.min.js"></script> -->
+  </body>
+</html>
